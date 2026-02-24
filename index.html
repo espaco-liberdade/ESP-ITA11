@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clase 11: ¿Qué hiciste el fin de semana? - Pasaporte Italiano</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+            line-height: 1.7;
+        }
+        .header-gradient {
+            background: linear-gradient(90deg, #008C45 0%, #F4F5F0 50%, #CD212A 100%);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        th, td {
+            border: 1px solid #e5e7eb;
+            padding: 12px;
+            text-align: left;
+            vertical-align: middle;
+        }
+        th {
+            background-color: #008C45;
+            color: white;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            letter-spacing: 0.05em;
+        }
+        tr:nth-child(even) {
+            background-color: #f9fafb;
+        }
+        .ipa {
+            font-family: monospace;
+            color: #3498db;
+            font-weight: bold;
+        }
+        .pronuncia-guia {
+            font-style: italic;
+            color: #666;
+            font-size: 0.85em;
+            display: block;
+        }
+        .audio-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 1.2em;
+            color: #3498db;
+            transition: transform 0.2s;
+            padding: 2px;
+            display: inline-flex;
+            align-items: center;
+        }
+        .audio-btn:hover {
+            transform: scale(1.2);
+        }
+        .nota-gramatical, .bloco-cultural {
+            background: #fdfbeA;
+            border-left: 5px solid #008C45;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .nota-dica {
+            background: #fff0f1;
+            border-left: 5px solid #CD212A;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .gabarito-oculto {
+            background-color: #b21b22;
+            color: #b21b22;
+            border-radius: 4px;
+            padding: 2px 6px;
+            font-weight: bold;
+            transition: all 0.3s;
+            cursor: pointer;
+            user-select: none;
+        }
+        .gabarito-oculto:hover {
+            background-color: #fff0f1;
+            color: #b21b22;
+        }
+        .traduccion-pequena {
+            font-size: 0.8em;
+            color: #666;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <!-- BOTÓN VOLVER -->
+    <div class="max-w-6xl mx-auto mb-6">
+        <a href="https://espaco-liberdade.github.io/ESP-ITA" class="inline-flex items-center text-[#3498db] font-semibold hover:underline">
+            ← Volver al Menú
+        </a>
+    </div>
+
+    <!-- TÍTULO PRINCIPAL -->
+    <header class="max-w-6xl mx-auto mb-10 text-center">
+        <div class="header-gradient p-1 rounded-lg shadow-lg">
+            <div class="bg-white p-6 rounded-md">
+                <h1 class="text-3xl md:text-4xl font-bold text-gray-800 uppercase tracking-tight">
+                    📘 Clase 11: ¿Qué hiciste el fin de semana? 🇮🇹<br>
+                    <span class="text-2xl text-gray-500 font-normal">(Cosa hai fatto nel fine settimana?)</span>
+                </h1>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto space-y-12">
+        
+        <!-- 1. INTRODUCCIÓN -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6">1. Introducción</h2>
+            <div class="space-y-4 text-gray-700 leading-relaxed text-justify">
+                <p><em>¡Benvenuto/a al Modulo 2! <span class="traduccion-pequena">(¡Bienvenido/a al Módulo 2!)</span></em> Ahora que ya tienes una base sólida en italiano, es hora de dar un paso fundamental: aprender a hablar del pasado.</p>
+                <p>En esta clase, desentrañaremos el <strong>Passato Prossimo</strong>, el tiempo verbal más común para hablar de eventos que ya han sucedido. Comenzaremos con los verbos que usan el auxiliar <strong>avere</strong> (tener/haber). Al final de esta lección, serás capaz de contar qué hiciste el fin de semana, en un viaje o en cualquier otra experiencia pasada, haciendo tus conversaciones mucho más ricas e interesantes. <em>¿Hai studiato le lezioni precedenti? Perfetto, allora iniziamo! <span class="traduccion-pequena">(¿Has estudiado las lecciones anteriores? Perfecto, ¡entonces empecemos!)</span></em></p>
+            </div>
+        </section>
+
+        <!-- 2. VOCABULARIO CLAVE -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 text-center md:text-left">2. Vocabulario clave: Actividades Pasadas</h2>
+            <div class="overflow-x-auto">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Italiano + Audio</th>
+                            <th>Traducción / Pronunciación</th>
+                            <th>Italiano + Audio</th>
+                            <th>Traducción / Pronunciación</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Il fine settimana <button class="audio-btn" onclick="playAudio('Il fine settimana')">🔊</button></div></td>
+                            <td>El fin de semana<br><span class="ipa">/il ˈfi.ne set.tiˈma.na/</span><br><span class="pronuncia-guia">(Il FÍ-ne set-ti-MÁ-na)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Ieri <button class="audio-btn" onclick="playAudio('Ieri')">🔊</button></div></td>
+                            <td>Ayer<br><span class="ipa">/ˈjɛ.ri/</span><br><span class="pronuncia-guia">(IÉ-ri)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Mangiare <button class="audio-btn" onclick="playAudio('Mangiare')">🔊</button></div></td>
+                            <td>Comer<br><span class="ipa">/manˈdʒa.re/</span><br><span class="pronuncia-guia">(Man-DJÁ-re)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">La settimana scorsa <button class="audio-btn" onclick="playAudio('La settimana scorsa')">🔊</button></div></td>
+                            <td>La semana pasada<br><span class="ipa">/la set.tiˈma.na ˈskor.sa/</span><br><span class="pronuncia-guia">(La set-ti-MÁ-na SCÓR-sa)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Parlare <button class="audio-btn" onclick="playAudio('Parlare')">🔊</button></div></td>
+                            <td>Hablar<br><span class="ipa">/parˈla.re/</span><br><span class="pronuncia-guia">(Par-LÁ-re)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Il mese scorso <button class="audio-btn" onclick="playAudio('Il mese scorso')">🔊</button></div></td>
+                            <td>El mes pasado<br><span class="ipa">/il ˈme.ze ˈskor.so/</span><br><span class="pronuncia-guia">(Il MÊ-ze SCÓR-so)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Guardare <button class="audio-btn" onclick="playAudio('Guardare')">🔊</button></div></td>
+                            <td>Mirar / Ver (TV)<br><span class="ipa">/ɡwarˈda.re/</span><br><span class="pronuncia-guia">(Guar-DÁ-re)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">L'anno scorso <button class="audio-btn" onclick="playAudio('Lanno scorso')">🔊</button></div></td>
+                            <td>El año pasado<br><span class="ipa">/ˈlan.no ˈskor.so/</span><br><span class="pronuncia-guia">(LÁN-no SCÓR-so)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Comprare <button class="audio-btn" onclick="playAudio('Comprare')">🔊</button></div></td>
+                            <td>Comprar<br><span class="ipa">/komˈpra.re/</span><br><span class="pronuncia-guia">(Com-PRÁ-re)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Una volta <button class="audio-btn" onclick="playAudio('Una volta')">🔊</button></div></td>
+                            <td>Una vez<br><span class="ipa">/ˈu.na ˈvɔl.ta/</span><br><span class="pronuncia-guia">(Ú-na VÓL-ta)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Lavorare <button class="audio-btn" onclick="playAudio('Lavorare')">🔊</button></div></td>
+                            <td>Trabajar<br><span class="ipa">/la.voˈra.re/</span><br><span class="pronuncia-guia">(La-vo-RÁ-re)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Stamattina <button class="audio-btn" onclick="playAudio('Stamattina')">🔊</button></div></td>
+                            <td>Esta mañana<br><span class="ipa">/sta.matˈti.na/</span><br><span class="pronuncia-guia">(Sta-mat-TÍ-na)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Incontrare <button class="audio-btn" onclick="playAudio('Incontrare')">🔊</button></div></td>
+                            <td>Encontrar (a alguien)<br><span class="ipa">/in.konˈtra.re/</span><br><span class="pronuncia-guia">(In-con-TRÁ-re)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Ieri sera <button class="audio-btn" onclick="playAudio('Ieri sera')">🔊</button></div></td>
+                            <td>Ayer por la noche<br><span class="ipa">/ˈjɛ.ri ˈse.ra/</span><br><span class="pronuncia-guia">(IÉ-ri SÊ-ra)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Ascoltare <button class="audio-btn" onclick="playAudio('Ascoltare')">🔊</button></div></td>
+                            <td>Escuchar<br><span class="ipa">/a.skolˈta.re/</span><br><span class="pronuncia-guia">(As-col-TÁ-re)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Il concerto <button class="audio-btn" onclick="playAudio('Il concerto')">🔊</button></div></td>
+                            <td>El concierto<br><span class="ipa">/il konˈtʃɛr.to/</span><br><span class="pronuncia-guia">(Il con-TCHÉR-to)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Dormire <button class="audio-btn" onclick="playAudio('Dormire')">🔊</button></div></td>
+                            <td>Dormir<br><span class="ipa">/dorˈmi.re/</span><br><span class="pronuncia-guia">(Dor-MÍ-re)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">La mostra <button class="audio-btn" onclick="playAudio('La mostra')">🔊</button></div></td>
+                            <td>La exposición<br><span class="ipa">/la ˈmo.stra/</span><br><span class="pronuncia-guia">(La MÔS-tra)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Finire <button class="audio-btn" onclick="playAudio('Finire')">🔊</button></div></td>
+                            <td>Terminar<br><span class="ipa">/fiˈni.re/</span><br><span class="pronuncia-guia">(Fi-NÍ-re)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Interessante <button class="audio-btn" onclick="playAudio('Interessante')">🔊</button></div></td>
+                            <td>Interesante<br><span class="ipa">/in.te.resˈsan.te/</span><br><span class="pronuncia-guia">(In-te-res-SÁN-te)</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 3. GRAMÁTICA ESENCIAL -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">3. Gramática Esencial</h2>
+            
+            <div class="nota-gramatical">
+                <h4 class="font-bold text-lg mb-4 text-[#005a2c]">💡 El Passato Prossimo: ¿Qué es y cómo se forma?</h4>
+                <p class="mb-4">El <em>Passato Prossimo</em> es un tiempo verbal compuesto, usado para hablar de acciones concluidas en el pasado. Es el tiempo del pasado más común en la lengua hablada. Al ser "compuesto", está formado por <strong>dos partes</strong>: un verbo auxiliar + un participio pasado.</p>
+                <p class="mb-4 font-bold bg-white p-2 rounded border border-gray-200 text-center">Fórmula: [ Sujeto ] + [ Verbo Auxiliar en Presente ] + [ Participio Pasado del Verbo Principal ]</p>
+                <p class="mb-4">Existen dos verbos auxiliares: <strong>AVERE</strong> y <strong>ESSERE</strong>. Hoy nos enfocaremos solo en el auxiliar <strong>AVERE</strong>, que se usa con la mayoría de los verbos, especialmente aquellos que pueden tener un objeto directo (verbos transitivos).</p>
+                
+                <h5 class="font-bold mb-2">Parte 1: El Auxiliar AVERE (Repaso)</h5>
+                <div class="overflow-x-auto mb-6">
+                    <table class="text-sm w-1/2">
+                        <thead><tr><th>Persona</th><th>Verbo Avere + Audio</th></tr></thead>
+                        <tbody>
+                            <tr><td>Io</td><td class="font-bold"><div class="flex justify-between items-center">ho <button class="audio-btn" onclick="playAudio('ho')">🔊</button></div></td></tr>
+                            <tr><td>Tu</td><td class="font-bold"><div class="flex justify-between items-center">hai <button class="audio-btn" onclick="playAudio('hai')">🔊</button></div></td></tr>
+                            <tr><td>Lui/Lei</td><td class="font-bold"><div class="flex justify-between items-center">ha <button class="audio-btn" onclick="playAudio('ha')">🔊</button></div></td></tr>
+                            <tr><td>Noi</td><td class="font-bold"><div class="flex justify-between items-center">abbiamo <button class="audio-btn" onclick="playAudio('abbiamo')">🔊</button></div></td></tr>
+                            <tr><td>Voi</td><td class="font-bold"><div class="flex justify-between items-center">avete <button class="audio-btn" onclick="playAudio('avete')">🔊</button></div></td></tr>
+                            <tr><td>Loro</td><td class="font-bold"><div class="flex justify-between items-center">hanno <button class="audio-btn" onclick="playAudio('hanno')">🔊</button></div></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="nota-gramatical mt-8">
+                <h4 class="font-bold text-lg mb-4 text-[#b21b22]">💡 Parte 2: El Participio Pasado (Il Participio Passato)</h4>
+                <p class="mb-4">La segunda parte de nuestra fórmula es el participio pasado. Para verbos regulares, la formación es muy simple:</p>
+                <div class="overflow-x-auto mb-6">
+                    <table class="text-sm">
+                        <thead><tr><th>Terminación del Infinitivo</th><th>Terminación del Participio</th><th>Ejemplo</th><th>Resultado</th></tr></thead>
+                        <tbody>
+                            <tr><td><strong>-ARE</strong></td><td><strong>-ATO</strong></td><td>parl<strong>are</strong></td><td>parl<strong>ato</strong> (hablado)</td></tr>
+                            <tr><td><strong>-ERE</strong></td><td><strong>-UTO</strong></td><td>cred<strong>ere</strong></td><td>cred<strong>uto</strong> (creído)</td></tr>
+                            <tr><td><strong>-IRE</strong></td><td><strong>-ITO</strong></td><td>fin<strong>ire</strong></td><td>fin<strong>ito</strong> (terminado)</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h5 class="font-bold mb-2">Ejemplo Completo: Verbo PARLARE</h5>
+                <ul class="list-disc list-inside mb-4 text-sm">
+                    <li>Io <strong>ho parlato</strong>. <span class="traduccion-pequena">(Yo he hablado / hablé.)</span></li>
+                    <li>Tu <strong>hai parlato</strong>. <span class="traduccion-pequena">(Tú has hablado / hablaste.)</span></li>
+                    <li>Lui <strong>ha parlato</strong>. <span class="traduccion-pequena">(Él ha hablado / habló.)</span></li>
+                    <li>Noi <strong>abbiamo parlato</strong>. <span class="traduccion-pequena">(Nosotros hemos hablado / hablamos.)</span></li>
+                    <li>Voi <strong>avete parlato</strong>. <span class="traduccion-pequena">(Vosotros habéis hablado / hablasteis.)</span></li>
+                    <li>Loro <strong>hanno parlato</strong>. <span class="traduccion-pequena">(Ellos han hablado / hablaron.)</span></li>
+                </ul>
+                <p class="mb-4 text-sm font-bold text-[#CD212A]">Regla de Oro: Cuando el auxiliar es AVERE, el participio pasado NUNCA cambia. Siempre termina en -o, independientemente de quién hable (masculino, femenino, singular o plural).</p>
+
+                <h5 class="font-bold mb-2">Participios Pasados Irregulares Comunes (con Avere)</h5>
+                <p class="mb-4 text-sm">Muchos verbos comunes tienen participios irregulares. Es necesario memorizarlos. Aquí están algunos de los más importantes:</p>
+                <div class="overflow-x-auto">
+                    <table class="text-sm">
+                        <thead><tr><th>Infinitivo</th><th>Participio Pasado</th><th>Infinitivo</th><th>Participio Pasado</th></tr></thead>
+                        <tbody>
+                            <tr><td><strong>fare</strong> (hacer)</td><td class="font-bold">fatto</td><td><strong>leggere</strong> (leer)</td><td class="font-bold">letto</td></tr>
+                            <tr><td><strong>dire</strong> (decir)</td><td class="font-bold">detto</td><td><strong>prendere</strong> (tomar/coger)</td><td class="font-bold">preso</td></tr>
+                            <tr><td><strong>scrivere</strong> (escribir)</td><td class="font-bold">scritto</td><td><strong>vedere</strong> (ver)</td><td class="font-bold">visto</td></tr>
+                            <tr><td><strong>aprire</strong> (abrir)</td><td class="font-bold">aperto</td><td><strong>chiudere</strong> (cerrar)</td><td class="font-bold">chiuso</td></tr>
+                            <tr><td><strong>chiedere</strong> (pedir)</td><td class="font-bold">chiesto</td><td><strong>mettere</strong> (poner)</td><td class="font-bold">messo</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. FRASES ESENCIALES (3 COLUMNAS - 50 FRASES) -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">4. Frases Esenciales para el Día a Día</h2>
+            <div class="overflow-x-auto">
+                <table class="text-sm">
+                    <thead>
+                        <tr>
+                            <th>ITALIANO + ÁUDIO</th>
+                            <th>TRANSCRIÇÃO IPA + SIMPLIFICADA</th>
+                            <th>TRADUCCIÓN</th>
+                        </tr>
+                    </thead>
+                    <tbody id="phrases-container">
+                        <script>
+                            const aula11Phrases = [
+                                ["Ciao! Cosa hai fatto ieri?", "/ˈtʃa.o ˈkɔ.za ˈai ˈfat.to ˈjɛ.ri/", "(TCHÁO! CÓ-za ái FÁT-to IÉ-ri?)", "¡Hola! ¿Qué hiciste ayer?"],
+                                ["Ieri ho lavorato tutto il giorno.", "/ˈjɛ.ri ɔ la.voˈra.to ˈtut.to il ˈdʒor.no/", "(IÉ-ri ó la-vo-RÁ-to TÚT-to il DJÓR-no)", "Ayer trabajé todo el día."],
+                                ["E tu, cosa hai fatto nel fine settimana?", "/e ˈtu ˈkɔ.za ˈai ˈfat.to nel ˈfi.ne set.tiˈma.na/", "(E tu, CÓ-za ái FÁT-to nel FÍ-ne set-ti-MÁ-na?)", "¿Y tú, qué hiciste el fin de semana?"],
+                                ["Sabato ho incontrato degli amici.", "/ˈsa.ba.to ɔ in.konˈtra.to deʎˈʎi aˈmi.tʃi/", "(SÁ-ba-to ó in-con-TRÁ-to de-lhi a-MÍ-tchi)", "El sábado me encontré con unos amigos."],
+                                ["Abbiamo mangiato una pizza buonissima.", "/abˈbja.mo manˈdʒa.to ˈu.na ˈpit.tsa bwoˈnis.si.ma/", "(Ab-BIÁ-mo man-DJÁ-to Ú-na PÍT-tsa buo-NÍS-si-ma)", "Comimos una pizza buenísima."],
+                                ["Hai parlato molto in italiano?", "/ˈai parˈla.to ˈmol.to in i.taˈlja.no/", "(Ái par-LÁ-to MÓL-to in i-ta-LIÁ-no?)", "¿Hablaste mucho en italiano?"],
+                                ["Sì, abbiamo parlato solo in italiano.", "/ˈsi abˈbja.mo parˈla.to ˈso.lo in i.taˈlja.no/", "(Sì, ab-BIÁ-mo par-LÁ-to SÔ-lo in i-ta-LIÁ-no)", "Sí, hablamos solo en italiano."],
+                                ["Ieri sera ho guardato un film in TV.", "/ˈjɛ.ri ˈse.ra ɔ ɡwarˈda.to un ˈfilm in tiˈvu/", "(IÉ-ri SÊ-ra ó guar-DÁ-to un film in ti-VÚ)", "Ayer por la noche vi una película en la TV."],
+                                ["Avete comprato qualcosa al mercato?", "/aˈve.te komˈpra.to kwalˈkɔ.za al merˈka.to/", "(A-VÊ-te com-PRÁ-to qual-CÓ-za al mer-CÁ-to?)", "¿Comprasteis algo en el mercado?"],
+                                ["Sì, abbiamo comprato della frutta.", "/ˈsi abˈbja.mo komˈpra.to ˈdel.la ˈfrut.ta/", "(Sì, ab-BIÁ-mo com-PRÁ-to DÉL-la FRÚT-ta)", "Sí, compramos fruta."],
+                                ["Maria ha finito i compiti?", "/maˈri.a a fiˈni.to i ˈkom.pi.ti/", "(Ma-RÍ-a á fi-NÍ-to i CÔM-pi-ti?)", "¿María terminó los deberes?"],
+                                ["No, non ha ancora finito.", "/ˈnɔ non a anˈko.ra fiˈni.to/", "(Nó, non á an-CÔ-ra fi-NÍ-to)", "No, aún no ha terminado."],
+                                ["I bambini hanno giocato in giardino.", "/i bamˈbi.ni ˈan.no dʒoˈka.to in dʒarˈdi.no/", "(I bam-BÍ-ni ÁN-no djo-CÁ-to in djar-DÍ-no)", "Los niños jugaron en el jardín."],
+                                ["Ho dormito fino a tardi domenica mattina.", "/ɔ dorˈmi.to ˈfi.no a ˈtar.di doˈme.ni.ka matˈti.na/", "(Ó dor-MÍ-to FÍ-no a TÁR-di do-MÊ-ni-ca mat-TÍ-na)", "Dormí hasta tarde el domingo por la mañana."],
+                                ["Abbiamo pulito la casa.", "/abˈbja.mo puˈli.to la ˈka.za/", "(Ab-BIÁ-mo pu-LÍ-to la KÁ-za)", "Limpiamos la casa."],
+                                ["Hai ricevuto la mia e-mail?", "/ˈai ri.tʃeˈvu.to la ˈmi.a eˈmɛil/", "(Ái ri-tche-VÚ-to la MÍ-a e-mêil?)", "¿Recibiste mi correo electrónico?"],
+                                ["Sì, ho ricevuto tutto, grazie.", "/ˈsi ɔ ri.tʃeˈvu.to ˈtut.to ˈɡrat.tsje/", "(Sì, ó ri-tche-VÚ-to TÚT-to, GRÁ-tsie)", "Sí, recibí todo, gracias."],
+                                ["L'anno scorso abbiamo studiato molto.", "/ˈlan.no ˈskor.so abˈbja.mo stuˈdja.to ˈmol.to/", "(LÁN-no SCÓR-so ab-BIÁ-mo stu-DIÁ-to MÓL-to)", "El año pasado estudiamos mucho."],
+                                ["Non ho capito bene la lezione.", "/non ɔ kaˈpi.to ˈbɛ.ne la letˈtsjo.ne/", "(Non ó ca-PÍ-to BÉ-ne la le-TSIÔ-ne)", "No entendí bien la lección."],
+                                ["Hai visto il mio telefono?", "/ˈai ˈvi.sto il ˈmi.o teˈlɛ.fo.no/", "(Ái VÍS-to il MÍ-o te-LÉ-fo-no?)", "¿Has visto mi teléfono?"],
+                                ["No, non ho visto niente.", "/ˈnɔ non ɔ ˈvi.sto ˈnjɛn.te/", "(Nó, non ó VÍS-to NIÊN-te)", "No, no he visto nada."],
+                                ["Cosa avete mangiato a pranzo?", "/ˈkɔ.za aˈve.te manˈdʒa.to a ˈpran.dzo/", "(CÓ-za a-VÊ-te man-DJÁ-to a PRÁN-dzo?)", "¿Qué comisteis en el almuerzo?"],
+                                ["Abbiamo mangiato del riso e del pollo.", "/abˈbja.mo manˈdʒa.to del ˈri.zo e del ˈpol.lo/", "(Ab-BIÁ-mo man-DJÁ-to del RÍ-zo e del PÓL-lo)", "Comimos arroz y pollo."],
+                                ["Ho letto un libro molto interessante.", "/ɔ ˈlɛt.to un ˈli.bro ˈmol.to in.te.resˈsan.te/", "(Ó LÉT-to un LÍ-bro MÓL-to in-te-res-SÁN-te)", "Leí un libro muy interesante."],
+                                ["Hai scritto l'e-mail al professore?", "/ˈai ˈskrit.to leˈmɛil al pro.fesˈso.re/", "(Ái SCRÍT-to le-mêil al pro-fes-SÔ-re?)", "¿Escribiste el correo al profesor?"],
+                                ["I miei genitori hanno telefonato stamattina.", "/i ˈmjɛ.i dʒe.niˈto.ri ˈan.no te.le.foˈna.to sta.matˈti.na/", "(I miêi dje-ni-TÔ-ri ÁN-no te-le-fo-NÁ-to sta-mat-TÍ-na)", "Mis padres llamaron esta mañana."],
+                                ["Ho preso un caffè al bar.", "/ɔ ˈpre.zo un kafˈfɛ al ˈbar/", "(Ó PRÊ-zo un caf-FÉ al bar)", "Tomé un café en el bar."],
+                                ["Che cosa hanno detto?", "/ke ˈkɔ.za ˈan.no ˈdet.to/", "(Ke CÓ-za ÁN-no DÉT-to?)", "¿Qué dijeron?"],
+                                ["Non hanno detto niente di importante.", "/non ˈan.no ˈdet.to ˈnjɛn.te di im.porˈtan.te/", "(Non ÁN-no DÉT-to NIÊN-te di im-por-TÁN-te)", "No dijeron nada importante."],
+                                ["Hai messo lo zucchero nel caffè?", "/ˈai ˈmes.so lo ˈdzuk.ke.ro nel kafˈfɛ/", "(Ái MÉS-so lo DÚK-ke-ro nel caf-FÉ?)", "¿Pusiste azúcar en el café?"],
+                                ["Ho aperto la finestra perché ho caldo.", "/ɔ aˈpɛr.to la fiˈnɛ.stra perˈke ɔ ˈkal.do/", "(Ó a-PÉR-to la fi-NÉS-tra per-KÉ ó CÁL-do)", "Abrí la ventana porque tengo calor."],
+                                ["Hai chiuso la porta a chiave?", "/ˈai ˈkju.zo la ˈpɔr.ta a ˈkja.ve/", "(Ái QUIÚ-zo la PÓR-ta a QUIÁ-ve?)", "¿Cerraste la puerta con llave?"],
+                                ["Ieri abbiamo ascoltato della musica classica.", "/ˈjɛ.ri abˈbja.mo a.skolˈta.to ˈdel.la ˈmu.zi.ka ˈklas.si.ka/", "(IÉ-ri ab-BIÁ-mo as-col-TÁ-to DÉL-la MÚ-zi-ca CLÁS-si-ca)", "Ayer escuchamos música clásica."],
+                                ["Ho chiesto un'informazione al vigile.", "/ɔ ˈkjɛ.sto u.nin.for.matˈtsjo.ne al ˈvi.dʒi.le/", "(Ó QUIÊS-to u-nin-for-ma-TSIÔ-ne al VÍ-dji-le)", "Pedí información al guardia."],
+                                ["Non abbiamo ancora deciso cosa fare.", "/non abˈbja.mo anˈko.ra deˈtʃi.zo ˈkɔ.za ˈfa.re/", "(Non ab-BIÁ-mo an-CÔ-ra de-TCHÍ-zo CÓ-za FÁ-re)", "Aún no hemos decidido qué hacer."],
+                                ["Avete vinto la partita?", "/aˈve.te ˈvin.to la parˈti.ta/", "(A-VÊ-te VÍN-to la par-TÍ-ta?)", "¿Ganasteis el partido?"],
+                                ["No, abbiamo perso.", "/ˈnɔ abˈbja.mo ˈpɛr.so/", "(Nó, ab-BIÁ-mo PÉR-so)", "No, perdimos."],
+                                ["Ho conosciuto una ragazza molto simpatica.", "/ɔ ko.noʃˈʃu.to ˈu.na raˈɡat.tsa ˈmol.to simˈpa.ti.ka/", "(Ó co-no-SHÚ-to Ú-na ra-GÁT-tsa MÓL-to sim-PÁ-ti-ca)", "Conocí a una chica muy simpática."],
+                                ["Dove hai messo le mie chiavi?", "/ˈdo.ve ˈai ˈmes.so le ˈmi.e ˈkja.vi/", "(DÔ-ve ái MÉS-so le MÍ-e QUIÁ-vi?)", "¿Dónde pusiste mis llaves?"],
+                                ["Le ho messe sul tavolo.", "/le ɔ ˈmes.se sul ˈta.vo.lo/", "(Le ó MÉS-se sul TÁ-vo-lo)", "Las puse sobre la mesa."],
+                                ["Ho passato un bellissimo fine settimana.", "/ɔ pasˈsa.to um belˈlis.si.mo ˈfi.ne set.tiˈma.na/", "(Ó pas-SÁ-to um bel-LÍS-si-mo FÍ-ne set-ti-MÁ-na)", "Pasé un fin de semana maravilloso."],
+                                ["Perché non hai risposto al telefono?", "/perˈke non ˈai riˈspo.sto al teˈlɛ.fo.no/", "(Per-KÉ non ái ris-PÔS-to al te-LÉ-fo-no?)", "¿Por qué no contestaste al teléfono?"],
+                                ["Scusa, non ho sentito.", "/ˈsku.za non ɔ senˈti.to/", "(SCÚ-za, non ó sen-TÍ-to)", "Perdona, no oí."],
+                                ["Chi ha pagato il conto?", "/ˈki a paˈɡa.to il ˈkon.to/", "(Qui á pa-GÁ-to il CÔN-to?)", "¿Quién pagó la cuenta?"],
+                                ["Abbiamo pagato noi.", "/abˈbja.mo paˈɡa.to ˈnoi/", "(Ab-BIÁ-mo pa-GÁ-to nói)", "Pagamos nosotros."],
+                                ["Ho offerto io il caffè.", "/ɔ ofˈfɛr.to ˈi.o il kafˈfɛ/", "(Ó of-FÉR-to Í-o il caf-FÉ)", "Yo invité el café."],
+                                ["Avete già visitato questo museo?", "/aˈve.te ˈdʒa vi.ziˈta.to ˈkwe.sto muˈzɛ.o/", "(A-VÊ-te djá vi-zi-TÁ-to QUÊS-to mu-ZÉ-o?)", "¿Ya habéis visitado este museo?"],
+                                ["Hanno vissuto a Napoli per dieci anni.", "/ˈan.no visˈsu.to a ˈna.po.li per ˈdjɛ.tʃi ˈan.ni/", "(ÁN-no vis-SÚ-to a NÁ-po-li per DIÉ-tchi ÁN-ni)", "Vivieron en Nápoles durante diez años."],
+                                ["Ho bevuto solo un bicchiere di vino.", "/ɔ beˈvu.to ˈso.lo um bikˈkjɛ.re di ˈvi.no/", "(Ó be-VÚ-to SÔ-lo um bi-QUIÉ-re di VÍ-no)", "Solo bebí una copa de vino."],
+                                ["Hai capito tutto?", "/ˈai kaˈpi.to ˈtut.to/", "(Ái ca-PÍ-to TÚT-to?)", "¿Has entendido todo?"]
+                            ];
+
+                            const phraseTbody = document.getElementById('phrases-container');
+                            aula11Phrases.forEach((p, i) => {
+                                const row = document.createElement('tr');
+                                row.innerHTML = `
+                                    <td class="font-medium">
+                                        <div class="flex items-center gap-2">
+                                            <span>${i+1}. ${p[0]}</span>
+                                            <button class="audio-btn" onclick="playAudio('${p[0]}')">🔊</button>
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <span class="ipa">${p[1]}</span>
+                                        <span class="pronuncia-guia">${p[2]}</span>
+                                    </td>
+                                    <td class="text-gray-600 text-sm">${p[3]}</td>
+                                `;
+                                phraseTbody.appendChild(row);
+                            });
+                        </script>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 5. TEXTO PARA ANÁLISIS -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 text-center md:text-left">5. Texto para Análisis: Il Fine Settimana Italiano</h2>
+            <div class="space-y-4 text-gray-700 leading-relaxed text-justify text-sm">
+                <p><strong>Lectura en Italiano:</strong></p>
+                <p class="bg-gray-50 p-4 rounded-lg italic border-l-4 border-[#008C45]">
+                    Il fine settimana per gli italiani è sacro. Dopo una settimana di lavoro, finalmente ci si può rilassare. Sabato scorso, per esempio, io e i miei amici abbiamo deciso di fare qualcosa di diverso. Abbiamo preso la macchina e siamo andati in un piccolo paese in collina. Abbiamo camminato molto e abbiamo scattato tante fotografie. A pranzo, abbiamo mangiato in una trattoria tipica. Io ho ordinato la pasta fatta in casa e ho bevuto un bicchiere di vino rosso locale. È stato tutto delizioso! Nel pomeriggio, abbiamo visitato un castello antico. Ho imparato molte cose sulla storia della regione. La sera, siamo tornati in città. Eravamo stanchi ma molto felici. Domenica, invece, ho riposato. Ho letto un buon libro e ho guardato un film. È stato un fine settimana perfetto.
+                </p>
+                <div class="mt-6">
+                    <p class="font-bold">Pregunta: ¿Cuál fue la principal actividad que hizo el narrador el sábado?</p>
+                    <ol class="list-[upper-alpha] list-inside mt-2 space-y-1">
+                        <li>Trabajó en la oficina todo el día.</li>
+                        <li>Visitó una gran ciudad en tren.</li>
+                        <li>Hizo una excursión a un pequeño pueblo en la colina con sus amigos.</li>
+                    </ol>
+                    <p class="mt-4"><strong>Respuesta:</strong> <span class="gabarito-oculto">Respuesta correcta: C</span></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. EJERCICIOS DE FIJACIÓN -->
+        <section class="bg-[#f4f9ff] p-6 md:p-8 rounded-xl border border-[#d1e3ff]">
+            <h2 class="text-2xl font-bold text-[#005a2c] mb-6 flex items-center uppercase">📝 6. Ejercicios de Fijación</h2>
+            <ol class="space-y-6">
+                <li>1. Pasa la frase al Passato Prossimo: "Io mangio una mela." -> <span class="gabarito-oculto">Io ho mangiato una mela.</span></li>
+                <li>2. Conjuga el verbo en la persona correcta: "Ieri voi (lavorare) molto." -> <span class="gabarito-oculto">avete lavorato</span></li>
+                <li>3. Pasa la frase al Passato Prossimo: "Tu leggi un libro." (Atención: participio irregular!) -> <span class="gabarito-oculto">Tu hai letto un libro.</span></li>
+                <li>4. Completa con el auxiliar correcto: "Loro non _________ capito la domanda." -> <span class="gabarito-oculto">hanno</span></li>
+                <li>5. Traduce al italiano: "Nosotros vimos una película bonita." -> <span class="gabarito-oculto">Noi abbiamo visto un bel film.</span></li>
+                <li>6. Pasa la frase al Passato Prossimo: "Lui scrive una lettera." (Atención: participio irregular!) -> <span class="gabarito-oculto">Lui ha scritto una lettera.</span></li>
+                <li>7. Completa la pregunta: "Cosa _________ (tu/fare) ieri sera?" -> <span class="gabarito-oculto">hai fatto</span></li>
+                <li>8. Traduce al italiano: "Yo no dormí bien." -> <span class="gabarito-oculto">Io non ho dormito bene.</span></li>
+                <li>9. Pasa la frase al Passato Prossimo: "Voi pulite la cucina." -> <span class="gabarito-oculto">Voi avete pulito la cucina.</span></li>
+                <li>10. Completa con la forma correcta: "Chi _________ (prendere) le mie chiavi?" -> <span class="gabarito-oculto">ha preso</span></li>
+            </ol>
+        </section>
+
+        <!-- 7. SISTEMA DE AUDIO -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">7. Sistema de Audio y Práctica</h2>
+            <p class="text-gray-700">Utiliza los botones de audio 🔊 en cada sección para escuchar la pronunciación nativa. Recuerda que la repetición activa es fundamental. <em>¡Ascolta e ripeti! <span class="traduccion-pequena">(¡Escucha y repite!)</span></em></p>
+        </section>
+
+        <!-- 8. PRONUNCIACIÓN -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">8. Pronunciación: ¡Las Consonantes Dobles otra vez!</h2>
+            <div class="nota-dica">
+                <p>Ahora que estás aprendiendo los participios pasados, la pronunciación correcta de las consonantes dobles se vuelve aún más crucial. Muchos participios irregulares tienen consonantes dobles, y la pronunciación incorrecta puede llevar a malentendidos.</p>
+                <p class="mt-4">Recuerda: mantén el sonido de la consonante doble un instante más. Compara:</p>
+                <ul class="space-y-3 mt-4 text-sm">
+                    <li>Fa<strong>t</strong>o (FÁ-to) = Destino vs Fa<strong>tt</strong>o (FÁT-to) = Hecho (de `fare`)</li>
+                    <li>Le<strong>t</strong>o (LÉ-to) = Leto (antiguo) vs Le<strong>tt</strong>o (LÉT-to) = Leído (de `leggere`) / Cama</li>
+                    <li>Me<strong>s</strong>e (MÊ-ze) = Mes vs Me<strong>ss</strong>o (MÉS-so) = Puesto/Colocado (de `mettere`)</li>
+                </ul>
+                <p class="mt-4 text-sm font-semibold">Practica diciendo estas palabras en voz alta, sintiendo la pequeña "pausa" o énfasis en la consonante doble. ¡Hará una gran diferencia en tu fluidez!</p>
+            </div>
+        </section>
+
+        <!-- 9. EXPRESIONES CULTURALES -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">9. Expresiones Culturales: Il Dolce Far Niente</h2>
+            <div class="bloco-cultural text-justify text-sm">
+                <p>Puede que hayas notado en la narración que el domingo fue un día de descanso. Esto refleja un concepto cultural italiano muy famoso: <strong>"il dolce far niente"</strong> (el dulce no hacer nada). No se trata de pereza, sino del arte de disfrutar el tiempo de forma relajada, sin la presión de la productividad. Puede ser sentarse en una plaza observando a la gente, tomar un café sin prisas, leer tranquilamente o simplemente no tener planes. Es una filosofía que valora el ocio, el descanso y los placeres simples de la vida como partes esenciales del bienestar, especialmente durante el fin de semana. Es el contrapunto perfecto para una semana de trabajo agitada.</p>
+            </div>
+        </section>
+
+        <!-- 10. RESUMEN -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">10. Resumen de la Clase 📑</h2>
+            <ul class="list-disc list-inside space-y-2 text-gray-700 text-sm">
+                <li>El <strong>Passato Prossimo</strong> es el principal tiempo verbal para hablar de acciones concluidas en el pasado.</li>
+                <li>Es un tiempo compuesto: <strong>Auxiliar AVERE (en presente) + Participio Pasado</strong>.</li>
+                <li>Para formar el participio pasado regular: -ARE → <strong>-ATO</strong>, -ERE → <strong>-UTO</strong>, -IRE → <strong>-ITO</strong>.</li>
+                <li>Muchos verbos comunes tienen <strong>participios pasados irregulares</strong> que necesitan ser memorizados (<em>fatto, letto, scritto, visto...</em>).</li>
+                <li>Con el auxiliar AVERE, el participio pasado <strong>nunca cambia</strong>.</li>
+            </ul>
+        </section>
+
+        <!-- 11. DESAFÍO -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100 text-center">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase tracking-wider">11. Desafío de la Clase 🚀</h2>
+            <p class="text-gray-700 mb-6 leading-relaxed max-w-3xl mx-auto">
+                Escribe un pequeño párrafo (al menos 4 frases) contando lo que hiciste el fin de semana pasado. Intenta usar al menos dos verbos con participio regular y dos con participio irregular. Ejemplo: <em>"Sabato ho lavorato. La sera ho visto un film e ho letto un libro. Domenica ho mangiato con la mia famiglia."</em>.
+            </p>
+            <div class="text-[#CD212A] font-bold text-3xl mb-2">¡In bocca al lupo!</div>
+        </section>
+
+        <!-- GABARITO FINAL -->
+        <section class="bg-gray-800 text-white p-8 rounded-xl shadow-lg border-t-4 border-[#3498db]">
+            <h2 class="text-xl font-bold text-[#3498db] mb-4 uppercase tracking-widest text-center md:text-left">Solucionario / Gabarito</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-2 text-sm text-gray-300">
+                <div>1. Io ho mangiato una mela.</div>
+                <div>2. avete lavorato</div>
+                <div>3. Tu hai letto un libro.</div>
+                <div>4. hanno</div>
+                <div>5. Noi abbiamo visto un bel film.</div>
+                <div>6. Lui ha scritto una lettera.</div>
+                <div>7. hai fatto</div>
+                <div>8. Io non ho dormito bene.</div>
+                <div>9. Voi avete pulito la cucina.</div>
+                <div>10. ha preso</div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="max-w-6xl mx-auto mt-12 mb-10 text-center text-sm text-gray-500">
+        <a href="https://espaco-liberdade.github.io/ESP-ITA" class="inline-block bg-[#3498db] text-white px-10 py-4 rounded-full font-bold shadow-lg hover:bg-[#2980b9] transition-all transform hover:-translate-y-1 mb-4">
+            Volver al Menú Principal
+        </a>
+        <p>© 2024 Pasaporte Italiano - Clase 11</p>
+    </footer>
+
+    <!-- SCRIPT DE AUDIO -->
+    <script>
+        let voices = [];
+        function loadVoices() {
+            voices = speechSynthesis.getVoices();
+        }
+        if (speechSynthesis.onvoiceschanged !== undefined) {
+            speechSynthesis.onvoiceschanged = loadVoices;
+        }
+        loadVoices();
+
+        function playAudio(text) {
+            speechSynthesis.cancel();
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'it-IT';
+            utterance.rate = 0.85;
+
+            const voice =
+                voices.find(v => v.lang === 'it-IT' && !v.localService && /Google|Premium|Enhanced|Siri/i.test(v.name)) ||
+                voices.find(v => v.lang === 'it-IT') ||
+                voices.find(v => v.lang.startsWith('it'));
+
+            if (voice) utterance.voice = voice;
+            speechSynthesis.speak(utterance);
+        }
+    </script>
+</body>
+</html>
